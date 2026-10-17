@@ -9,7 +9,7 @@
 |---|---|
 | Beads (база задач) | `.beads/` в репозитории, remote — [DoltHub](https://www.dolthub.com/repositories/dominicusin/Surypus-bd) |
 | GitHub Issues | https://github.com/surypus/surypus/issues |
-| GitHub Project | [https://github.com/orgs/surypus/projects/2](https://github.com/orgs/surypus/projects/2) |
+| GitHub Project | https://github.com/orgs/surypus/projects/2 |
 | Репозиторий | https://github.com/surypus/surypus |
 
 ## Статус задач
